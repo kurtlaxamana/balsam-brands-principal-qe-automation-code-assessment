@@ -1,0 +1,16 @@
+{
+  "name": "balsamhill-playwright-framework",
+  "version": "1.0.0",
+  "description": "Playwright POM Framework with Cross-Browser Testing and Data-Driven Support",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "report": "npx playwright show-report"
+  },
+  "author": "Kurt Steven Laxamana",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.48.2",
+    "dotenv": "^16.4.5"
+  }
+}
